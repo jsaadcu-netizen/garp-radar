@@ -19,7 +19,7 @@
    "\u2705 Market cap > $2.00B \u2014 $1.51T"
   ],
   "primera": 1781279440.6840675,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "SKHY": {
   "nombre": "SK hynix Inc.",
@@ -41,29 +41,7 @@
    "\u2705 Market cap > $2.00B \u2014 $933.09B"
   ],
   "primera": 1785469701.1050198,
-  "ultima_confirmacion": 1796467184.0766826
- },
- "TSM": {
-  "nombre": "Taiwan Semiconductor Manufactur",
-  "sector": "Technology",
-  "industria": "Semiconductors",
-  "precio": 376.37,
-  "market_cap": 1952032751616,
-  "score": 100,
-  "criterios": [
-   "\u2705 Ingresos YoY > 25.0% \u2014 50.9%",
-   "\u2705 Ingresos proyectados +1y > 15.0% (durabilidad) \u2014 38.1%",
-   "\u2705 Crecimiento EPS/utilidades > 20.0% \u2014 68.7%",
-   "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 65.8%",
-   "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 58.0%, fiscal 45.7% \u2192 50.8%",
-   "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $992.38B",
-   "\u2705 PEG < 1.5 \u2014 0.48",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 56.8% (20 analistas)",
-   "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $1.95T"
-  ],
-  "primera": 1791494298.9634464,
-  "ultima_confirmacion": 1796321256.2353234
+  "ultima_confirmacion": 1796498074.2676861
  },
  "LRCX": {
   "nombre": "Lam Research Corporation",
@@ -85,7 +63,7 @@
    "\u2705 Market cap > $2.00B \u2014 $245.46B"
   ],
   "primera": 1791827562.4437606,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "KLAC": {
   "nombre": "KLA Corporation",
@@ -107,7 +85,7 @@
    "\u2705 Market cap > $2.00B \u2014 $189.78B"
   ],
   "primera": 1793408345.3101916,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "PLTR": {
   "nombre": "Palantir Technologies Inc.",
@@ -123,13 +101,13 @@
    "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 84.7%",
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 45.6%, fiscal 10.8% \u2192 31.6%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $2.10B",
-   "\u2705 PEG < 1.5 \u2014 1.38",
+   "\u2705 PEG < 1.5 \u2014 1.39",
    "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 25.4% (31 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 buy",
    "\u2705 Market cap > $2.00B \u2014 $428.70B"
   ],
   "primera": 1793900118.6344612,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "AMD": {
   "nombre": "Advanced Micro Devices, Inc.",
@@ -151,7 +129,7 @@
    "\u2705 Market cap > $2.00B \u2014 $746.67B"
   ],
   "primera": 1794594608.9328086,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "CRDO": {
   "nombre": "Credo Technology Group Holding ",
@@ -173,7 +151,7 @@
    "\u2705 Market cap > $2.00B \u2014 $19.33B"
   ],
   "primera": 1795056218.725035,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "SNDK": {
   "nombre": "Sandisk Corporation",
@@ -195,7 +173,7 @@
    "\u2705 Market cap > $2.00B \u2014 $116.63B"
   ],
   "primera": 1795222025.7795334,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "ANET": {
   "nombre": "Arista Networks, Inc.",
@@ -219,28 +197,6 @@
   "primera": 1795495711.8818283,
   "ultima_confirmacion": 1796467184.0766826
  },
- "ALAB": {
-  "nombre": "Astera Labs, Inc.",
-  "sector": "Technology",
-  "industria": "Semiconductors",
-  "precio": 216.76,
-  "market_cap": 37885763584,
-  "score": 100,
-  "criterios": [
-   "\u2705 Ingresos YoY > 25.0% \u2014 153.7%",
-   "\u2705 Ingresos proyectados +1y > 15.0% (durabilidad) \u2014 69.5%",
-   "\u2705 Crecimiento EPS/utilidades > 20.0% \u2014 98.0%",
-   "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 73.9%",
-   "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 25.5%, fiscal -29.3% \u2192 20.3%",
-   "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $281.8M",
-   "\u2705 PEG < 1.5 \u2014 0.46",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 56.3% (21 analistas)",
-   "\u2705 Consenso Buy/Strong Buy \u2014 buy",
-   "\u2705 Market cap > $2.00B \u2014 $37.89B"
-  ],
-  "primera": 1796321256.2353234,
-  "ultima_confirmacion": 1796321256.2353234
- },
  "TXN": {
   "nombre": "Texas Instruments Incorporated",
   "sector": "Technology",
@@ -261,7 +217,7 @@
    "\u2705 Market cap > $2.00B \u2014 $257.86B"
   ],
   "primera": 1796435201.3758636,
-  "ultima_confirmacion": 1796467184.0766826
+  "ultima_confirmacion": 1796498074.2676861
  },
  "AMAT": {
   "nombre": "Applied Materials, Inc.",
