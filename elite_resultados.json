@@ -19,7 +19,7 @@
    "\u2705 Market cap > $2.00B \u2014 $848.78B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "SKHY": {
   "nombre": "SK hynix Inc.",
@@ -41,7 +41,7 @@
    "\u2705 Market cap > $2.00B \u2014 $932.66B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "LRCX": {
   "nombre": "Lam Research Corporation",
@@ -63,7 +63,7 @@
    "\u2705 Market cap > $2.00B \u2014 $246.31B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "TSM": {
   "nombre": "Taiwan Semiconductor Manufactur",
@@ -85,7 +85,7 @@
    "\u2705 Market cap > $2.00B \u2014 $1.84T"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "KLAC": {
   "nombre": "KLA Corporation",
@@ -107,7 +107,7 @@
    "\u2705 Market cap > $2.00B \u2014 $199.12B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "CRDO": {
   "nombre": "Credo Technology Group Holding ",
@@ -129,7 +129,7 @@
    "\u2705 Market cap > $2.00B \u2014 $19.36B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "WDC": {
   "nombre": "Western Digital Corporation",
@@ -151,7 +151,7 @@
    "\u2705 Market cap > $2.00B \u2014 $136.67B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "SNDK": {
   "nombre": "Sandisk Corporation",
@@ -173,7 +173,7 @@
    "\u2705 Market cap > $2.00B \u2014 $105.09B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1797685995.834363
+  "ultima_confirmacion": 1797702032.5375235
  },
  "ALAB": {
   "nombre": "Astera Labs, Inc.",
@@ -218,5 +218,27 @@
   ],
   "primera": 1797571036.906218,
   "ultima_confirmacion": 1797593506.4378538
+ },
+ "MCHP": {
+  "nombre": "Microchip Technology Incorporat",
+  "sector": "Technology",
+  "industria": "Semiconductors",
+  "precio": 64.51,
+  "market_cap": 35107868672,
+  "score": 94,
+  "criterios": [
+   "\u2705 Ingresos YoY > 25.0% \u2014 42.2%",
+   "\u2705 Ingresos proyectados +1y > 15.0% (durabilidad) \u2014 15.3%",
+   "\u2705 Crecimiento EPS/utilidades > 20.0% \u2014 2541.8%",
+   "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 62.7%",
+   "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 21.6%, fiscal 8.5% \u2192 11.2%",
+   "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $871.0M",
+   "\u2705 PEG < 1.5 \u2014 0.65",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 31.0% (25 analistas)",
+   "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
+   "\u2705 Market cap > $2.00B \u2014 $35.11B"
+  ],
+  "primera": 1797702032.5375235,
+  "ultima_confirmacion": 1797702032.5375235
  }
 }
