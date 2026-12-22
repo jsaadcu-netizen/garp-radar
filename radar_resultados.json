@@ -5,13 +5,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 141.44,
-  "cambio_pct": 0.15578616,
+  "cambio_pct": 0.155786,
   "crec_ingresos": 1.032,
   "upside": 0.6346933682126696,
   "rec_clave": "buy",
   "market_cap": 3394560065536,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "MU": {
   "score": 100,
@@ -19,13 +19,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 800.0,
-  "cambio_pct": -0.7899594,
+  "cambio_pct": -0.789959,
   "crec_ingresos": 3.663,
   "upside": 0.6233609999999998,
   "rec_clave": "strong_buy",
   "market_cap": 904524070912,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "AVGO": {
   "score": 91,
@@ -33,13 +33,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 399.79,
-  "cambio_pct": 2.423596,
+  "cambio_pct": 2.4236,
   "crec_ingresos": 0.967,
   "upside": 0.255822106605968,
   "rec_clave": "strong_buy",
   "market_cap": 1912585977856,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "AMD": {
   "score": 92,
@@ -47,13 +47,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 504.94,
-  "cambio_pct": -1.5404462,
+  "cambio_pct": -1.54045,
   "crec_ingresos": 0.447,
   "upside": 0.2736772685863666,
   "rec_clave": "strong_buy",
   "market_cap": 835708846080,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "PLTR": {
   "score": 80,
@@ -67,7 +67,7 @@
   "rec_clave": "buy",
   "market_cap": 498862358528,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CRDO": {
   "score": 100,
@@ -75,13 +75,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 100.83,
-  "cambio_pct": -1.5428199,
+  "cambio_pct": -1.54282,
   "crec_ingresos": 1.015,
   "upside": 0.9539062778934841,
   "rec_clave": "strong_buy",
   "market_cap": 19066142720,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "TSM": {
   "score": 100,
@@ -95,21 +95,21 @@
   "rec_clave": "strong_buy",
   "market_cap": 1856964788224,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "APH": {
-  "score": 95,
+  "score": 96,
   "nombre": "Amphenol Corporation",
   "sector": "Technology",
   "industria": "Electronic Components",
   "precio": 79.21,
   "cambio_pct": 0.75044,
   "crec_ingresos": 0.651,
-  "upside": 0.32691907587425845,
+  "upside": 0.3282480747380383,
   "rec_clave": "strong_buy",
   "market_cap": 195590193152,
   "primera": 1781279440.6840675,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "BMY": {
   "score": 21,
@@ -123,7 +123,7 @@
   "rec_clave": "hold",
   "market_cap": 113957789696,
   "primera": 1781296696.095258,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "INTC": {
   "score": 58,
@@ -131,13 +131,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 59.2,
-  "cambio_pct": 0.6802747,
+  "cambio_pct": 0.680275,
   "crec_ingresos": 0.209,
   "upside": 0.46637702702702705,
   "rec_clave": "buy",
   "market_cap": 314648002560,
   "primera": 1781308107.9330657,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "NOK": {
   "score": 73,
@@ -151,7 +151,7 @@
   "rec_clave": "buy",
   "market_cap": 47365292032,
   "primera": 1781308107.9330657,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SPCX": {
   "score": 75,
@@ -159,13 +159,13 @@
   "sector": "Industrials",
   "industria": "Aerospace & Defense",
   "precio": 151.77,
-  "cambio_pct": -1.4480492,
+  "cambio_pct": -1.44805,
   "crec_ingresos": 1.614,
-  "upside": 0.6614749291691373,
+  "upside": 0.6561771101008104,
   "rec_clave": "buy",
   "market_cap": 2061198163968,
   "primera": 1781660466.0210392,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SKHY": {
   "score": 100,
@@ -173,13 +173,13 @@
   "sector": "Technology",
   "industria": "Semiconductors",
   "precio": 131.37,
-  "cambio_pct": -0.67291653,
+  "cambio_pct": -0.672917,
   "crec_ingresos": 3.279,
   "upside": 0.8127643297556519,
   "rec_clave": "strong_buy",
   "market_cap": 926386159616,
   "primera": 1783968938.5002291,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "COUR": {
   "score": 69,
@@ -193,21 +193,21 @@
   "rec_clave": "buy",
   "market_cap": 1041063040,
   "primera": 1785174878.66723,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "ASX": {
   "score": 100,
   "nombre": "ASE Technology Holding Co., Ltd",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 33.46,
-  "cambio_pct": -1.12293,
+  "precio": 32.99,
+  "cambio_pct": -1.40465,
   "crec_ingresos": 0.448,
-  "upside": 0.5837319187089061,
+  "upside": 0.6062949378599575,
   "rec_clave": "strong_buy",
-  "market_cap": 73865412608,
+  "market_cap": 72827863040,
   "primera": 1785556077.1087623,
-  "ultima": 1797642947.0883222
+  "ultima": 1797911682.530141
  },
  "LRCX": {
   "score": 100,
@@ -215,13 +215,13 @@
   "sector": "Technology",
   "industria": "Semiconductor Equipment & Materials",
   "precio": 191.13,
-  "cambio_pct": -3.0682564,
+  "cambio_pct": -3.06826,
   "crec_ingresos": 0.544,
   "upside": 0.7269224088316854,
   "rec_clave": "strong_buy",
   "market_cap": 238754054144,
   "primera": 1785556077.1087623,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SMCI": {
   "score": 85,
@@ -229,13 +229,13 @@
   "sector": "Technology",
   "industria": "Computer Hardware",
   "precio": 26.45,
-  "cambio_pct": 1.4965515,
+  "cambio_pct": 1.49655,
   "crec_ingresos": 2.975,
   "upside": 0.6483931947069944,
   "rec_clave": "none",
   "market_cap": 17436565504,
   "primera": 1786374936.6961355,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "IREN": {
   "score": 40,
@@ -243,13 +243,13 @@
   "sector": "Financial Services",
   "industria": "Capital Markets",
   "precio": 13.5,
-  "cambio_pct": -4.795489,
+  "cambio_pct": -4.79549,
   "crec_ingresos": -0.05,
   "upside": 2.6474777777777776,
   "rec_clave": "buy",
   "market_cap": 5728824320,
   "primera": 1786461317.480942,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "ASTS": {
   "score": 75,
@@ -257,13 +257,13 @@
   "sector": "Technology",
   "industria": "Communication Equipment",
   "precio": 32.83,
-  "cambio_pct": 16.749647,
+  "cambio_pct": 16.7496,
   "crec_ingresos": 1.871,
   "upside": 0.6242180932074323,
   "rec_clave": "buy",
   "market_cap": 13155901440,
   "primera": 1786502564.1333537,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "GPRO": {
   "score": 0,
@@ -271,13 +271,13 @@
   "sector": "Technology",
   "industria": "Consumer Electronics",
   "precio": 0.4832,
-  "cambio_pct": 5.2035713,
+  "cambio_pct": 5.20357,
   "crec_ingresos": -0.41,
   "upside": -0.0687086092715232,
-  "rec_clave": "sell",
+  "rec_clave": "none",
   "market_cap": 106708768,
   "primera": 1786510837.4189425,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "VISN": {
   "score": 40,
@@ -305,7 +305,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 1821837568,
   "primera": 1788877884.5849261,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "GRAB": {
   "score": 64,
@@ -313,13 +313,13 @@
   "sector": "Technology",
   "industria": "Software - Application",
   "precio": 2.69,
-  "cambio_pct": -1.1029401,
+  "cambio_pct": -1.10294,
   "crec_ingresos": 0.274,
   "upside": 0.9935799256505576,
   "rec_clave": "strong_buy",
   "market_cap": 10859530240,
   "primera": 1788892732.2628791,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "VNET": {
   "score": 53,
@@ -341,13 +341,13 @@
   "sector": "Technology",
   "industria": "Information Technology Services",
   "precio": 11.38,
-  "cambio_pct": -7.2534666,
+  "cambio_pct": -7.25347,
   "crec_ingresos": 3.224,
-  "upside": 3.424687170474516,
+  "upside": 3.316137961335676,
   "rec_clave": "strong_buy",
   "market_cap": 3441165568,
   "primera": 1791473681.233478,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CIFR": {
   "score": 40,
@@ -369,13 +369,13 @@
   "sector": "Financial Services",
   "industria": "Capital Markets",
   "precio": 10.38,
-  "cambio_pct": -7.6512427,
+  "cambio_pct": -7.65124,
   "crec_ingresos": 0.507,
-  "upside": 1.2928709055876686,
+  "upside": 1.2658959537572252,
   "rec_clave": "strong_buy",
   "market_cap": 5205794304,
   "primera": 1791926005.2266738,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CRWV": {
   "score": 75,
@@ -383,13 +383,13 @@
   "sector": "Technology",
   "industria": "Software - Infrastructure",
   "precio": 54.86,
-  "cambio_pct": -1.170956,
+  "cambio_pct": -1.17096,
   "crec_ingresos": 1.682,
-  "upside": 0.933969376594969,
+  "upside": 0.9228545388261027,
   "rec_clave": "buy",
   "market_cap": 30893076480,
   "primera": 1791955027.049747,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "UMC": {
   "score": 52,
@@ -403,7 +403,7 @@
   "rec_clave": "hold",
   "market_cap": 33325197312,
   "primera": 1792557773.4950032,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CAPR": {
   "score": 6,
@@ -431,7 +431,7 @@
   "rec_clave": "buy",
   "market_cap": 8836459520,
   "primera": 1793315778.151419,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "KLAC": {
   "score": 90,
@@ -439,13 +439,13 @@
   "sector": "Technology",
   "industria": "Semiconductor Equipment & Materials",
   "precio": 147.04,
-  "cambio_pct": -3.7822366,
+  "cambio_pct": -3.78224,
   "crec_ingresos": 0.289,
   "upside": 0.40647238846572376,
   "rec_clave": "buy",
   "market_cap": 191587581952,
   "primera": 1793408345.3101916,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "FLNC": {
   "score": 6,
@@ -453,13 +453,13 @@
   "sector": "Industrials",
   "industria": "Electrical Equipment & Parts",
   "precio": 6.61,
-  "cambio_pct": 0.8390589,
+  "cambio_pct": 0.839059,
   "crec_ingresos": -0.286,
   "upside": -0.022314674735249614,
   "rec_clave": "hold",
   "market_cap": 1287594240,
   "primera": 1793519645.5538816,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "DELL": {
   "score": 96,
@@ -473,7 +473,7 @@
   "rec_clave": "buy",
   "market_cap": 221777920000,
   "primera": 1793678380.9445543,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CVS": {
   "score": 43,
@@ -487,7 +487,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 101219205120,
   "primera": 1793947167.0598164,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "COHR": {
   "score": 94,
@@ -501,7 +501,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 56042622976,
   "primera": 1794012900.701958,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "NIO": {
   "score": 75,
@@ -511,11 +511,11 @@
   "precio": 2.75,
   "cambio_pct": 2.99625,
   "crec_ingresos": 0.558,
-  "upside": 0.6812473818181818,
+  "upside": 0.6808461818181819,
   "rec_clave": "buy",
   "market_cap": 6890584576,
   "primera": 1794521635.5001986,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "AMAT": {
   "score": 100,
@@ -523,13 +523,13 @@
   "sector": "Technology",
   "industria": "Semiconductor Equipment & Materials",
   "precio": 317.75,
-  "cambio_pct": -3.201733,
+  "cambio_pct": -3.20173,
   "crec_ingresos": 0.531,
   "upside": 0.6984601101494886,
   "rec_clave": "strong_buy",
   "market_cap": 250109771776,
   "primera": 1794637073.4207933,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "F": {
   "score": 28,
@@ -543,7 +543,7 @@
   "rec_clave": "buy",
   "market_cap": 49915219968,
   "primera": 1794887436.4895346,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "IQ": {
   "score": 40,
@@ -551,13 +551,13 @@
   "sector": "Communication Services",
   "industria": "Entertainment",
   "precio": 0.4926,
-  "cambio_pct": 5.3689823,
+  "cambio_pct": 5.36898,
   "crec_ingresos": -0.101,
-  "upside": 1.1599033698741374,
+  "upside": 1.1593879415347137,
   "rec_clave": "buy",
   "market_cap": 475371168,
   "primera": 1794973338.7227793,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "TXN": {
   "score": 73,
@@ -579,13 +579,13 @@
   "sector": "Technology",
   "industria": "Software - Application",
   "precio": 148.5,
-  "cambio_pct": -4.236801,
+  "cambio_pct": -4.2368,
   "crec_ingresos": 11.269,
-  "upside": 0.0037435016835017606,
+  "upside": 0.003884781144781089,
   "rec_clave": "strong_buy",
   "market_cap": 1984946503680,
   "primera": 1795141053.1276643,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "OI": {
   "score": 40,
@@ -613,7 +613,7 @@
   "rec_clave": "buy",
   "market_cap": 263216578560,
   "primera": 1795169920.46079,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SNDK": {
   "score": 100,
@@ -621,13 +621,13 @@
   "sector": "Technology",
   "industria": "Computer Hardware",
   "precio": 91.85,
-  "cambio_pct": -0.50910014,
+  "cambio_pct": -0.5091,
   "crec_ingresos": 3.779,
   "upside": 1.4000862275449104,
   "rec_clave": "strong_buy",
   "market_cap": 104554217472,
   "primera": 1795222025.7795334,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "STLA": {
   "score": 32,
@@ -641,7 +641,7 @@
   "rec_clave": "hold",
   "market_cap": 8975203328,
   "primera": 1795600224.675579,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "FIS": {
   "score": 77,
@@ -655,7 +655,7 @@
   "rec_clave": "hold",
   "market_cap": 12654793728,
   "primera": 1796090221.6313787,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "M": {
   "score": 50,
@@ -669,7 +669,7 @@
   "rec_clave": "hold",
   "market_cap": 4651629568,
   "primera": 1796377180.875544,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "LSCC": {
   "score": 75,
@@ -691,13 +691,13 @@
   "sector": "Financial Services",
   "industria": "Credit Services",
   "precio": 13.06,
-  "cambio_pct": -0.5331279,
+  "cambio_pct": -0.533128,
   "crec_ingresos": 0.439,
   "upside": 0.5602810107197549,
   "rec_clave": "buy",
   "market_cap": 16949795840,
   "primera": 1796435201.3758636,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "UAA": {
   "score": 31,
@@ -711,35 +711,21 @@
   "rec_clave": "hold",
   "market_cap": 1722477696,
   "primera": 1796761351.2814913,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "NET": {
-  "score": 50,
+  "score": 49,
   "nombre": "Cloudflare, Inc.",
   "sector": "Technology",
   "industria": "Software - Infrastructure",
-  "precio": 374.83,
-  "cambio_pct": 2.39858,
+  "precio": 398.0,
+  "cambio_pct": 6.18147,
   "crec_ingresos": 0.392,
-  "upside": 0.01194888349385064,
+  "upside": -0.04696281407035171,
   "rec_clave": "buy",
-  "market_cap": 134336167936,
+  "market_cap": 142640119808,
   "primera": 1796792278.1439903,
-  "ultima": 1797702032.5375235
- },
- "UA": {
-  "score": 0,
-  "nombre": "Under Armour, Inc.",
-  "sector": "Consumer Cyclical",
-  "industria": "Apparel Manufacturing",
-  "precio": 3.83,
-  "cambio_pct": -2.29592,
-  "crec_ingresos": -0.069,
-  "upside": null,
-  "rec_clave": "none",
-  "market_cap": 1645159424,
-  "primera": 1797012395.300453,
-  "ultima": 1797642947.0883222
+  "ultima": 1797911682.530141
  },
  "IHRT": {
   "score": 28,
@@ -761,27 +747,13 @@
   "sector": "Communication Services",
   "industria": "Entertainment",
   "precio": 63.07,
-  "cambio_pct": 2.5028455,
+  "cambio_pct": 2.50285,
   "crec_ingresos": 0.118,
   "upside": 0.3198178214682099,
   "rec_clave": "buy",
   "market_cap": 258985984000,
   "primera": 1797125320.0611982,
-  "ultima": 1797892700.9575498
- },
- "CRBG": {
-  "score": 75,
-  "nombre": "Corebridge Financial Inc.",
-  "sector": "Financial Services",
-  "industria": "Asset Management",
-  "precio": 31.63,
-  "cambio_pct": 0.764574,
-  "crec_ingresos": 0.186,
-  "upside": 0.2988722731583939,
-  "rec_clave": "buy",
-  "market_cap": 13868992512,
-  "primera": 1797226753.8201969,
-  "ultima": 1797642947.0883222
+  "ultima": 1797911682.530141
  },
  "WDC": {
   "score": 100,
@@ -789,13 +761,13 @@
   "sector": "Technology",
   "industria": "Computer Hardware",
   "precio": 366.45,
-  "cambio_pct": 0.36976337,
+  "cambio_pct": 0.369763,
   "crec_ingresos": 0.555,
   "upside": 0.5541001500886888,
   "rec_clave": "buy",
   "market_cap": 137170763776,
   "primera": 1797370656.9497967,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "PLAY": {
   "score": 33,
@@ -851,21 +823,21 @@
   "rec_clave": "buy",
   "market_cap": 148823179264,
   "primera": 1797450897.3181355,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "UPST": {
   "score": 95,
   "nombre": "Upstart Holdings, Inc.",
   "sector": "Financial Services",
   "industria": "Credit Services",
-  "precio": 17.97,
-  "cambio_pct": 3.15729,
+  "precio": 18.49,
+  "cambio_pct": 2.89371,
   "crec_ingresos": 0.341,
-  "upside": 0.7370222593210908,
+  "upside": 0.6881714440237967,
   "rec_clave": "buy",
-  "market_cap": 1777388544,
+  "market_cap": 1828820992,
   "primera": 1797470668.2637608,
-  "ultima": 1797642947.0883222
+  "ultima": 1797911682.530141
  },
  "AAPL": {
   "score": 36,
@@ -873,13 +845,13 @@
   "sector": "Technology",
   "industria": "Consumer Electronics",
   "precio": 342.01,
-  "cambio_pct": 1.2582899,
+  "cambio_pct": 1.25829,
   "crec_ingresos": 0.117,
   "upside": 0.024332972720095856,
   "rec_clave": "buy",
   "market_cap": 4970151673856,
   "primera": 1797470668.2637608,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "AMZN": {
   "score": 39,
@@ -887,13 +859,13 @@
   "sector": "Consumer Cyclical",
   "industria": "Internet Retail",
   "precio": 269.62,
-  "cambio_pct": 1.9819919,
+  "cambio_pct": 1.98199,
   "crec_ingresos": 0.121,
   "upside": 0.213573177064016,
   "rec_clave": "strong_buy",
   "market_cap": 2915438166016,
   "primera": 1797470668.2637608,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "T": {
   "score": 30,
@@ -921,7 +893,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 291429023744,
   "primera": 1797493059.4904902,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SKIL": {
   "score": 6,
@@ -938,18 +910,18 @@
   "ultima": 1797865831.2719631
  },
  "CANG": {
-  "score": 25,
+  "score": 40,
   "nombre": "Cango Inc.",
   "sector": "Financial Services",
   "industria": "Capital Markets",
   "precio": 1.48,
   "cambio_pct": 4.22536,
   "crec_ingresos": -0.879,
-  "upside": 2.6846824324324325,
-  "rec_clave": "none",
+  "upside": 2.121621621621622,
+  "rec_clave": "strong_buy",
   "market_cap": 60712512,
   "primera": 1797493059.4904902,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CSTE": {
   "score": 0,
@@ -957,13 +929,13 @@
   "sector": "Industrials",
   "industria": "Building Products & Equipment",
   "precio": 0.1045,
-  "cambio_pct": -22.821266,
+  "cambio_pct": -22.8213,
   "crec_ingresos": -0.057,
   "upside": null,
   "rec_clave": "none",
   "market_cap": 3614577,
   "primera": 1797493059.4904902,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "BCRX": {
   "score": 76,
@@ -971,13 +943,13 @@
   "sector": "Healthcare",
   "industria": "Drug Manufacturers - Specialty & Generic",
   "precio": 7.05,
-  "cambio_pct": -1.8105799,
+  "cambio_pct": -1.81058,
   "crec_ingresos": 0.131,
   "upside": 1.9013546099290781,
   "rec_clave": "buy",
   "market_cap": 1813959808,
   "primera": 1797493059.4904902,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "BLND": {
   "score": 41,
@@ -991,7 +963,7 @@
   "rec_clave": "buy",
   "market_cap": 161571216,
   "primera": 1797493059.4904902,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SMR": {
   "score": 31,
@@ -1034,20 +1006,6 @@
   "market_cap": 622696384,
   "primera": 1797519777.7344189,
   "ultima": 1797831258.2652903
- },
- "MLCO": {
-  "score": 40,
-  "nombre": "Melco Resorts & Entertainment L",
-  "sector": "Consumer Cyclical",
-  "industria": "Resorts & Casinos",
-  "precio": 3.71,
-  "cambio_pct": 3.05556,
-  "crec_ingresos": -0.104,
-  "upside": 0.42857142857142855,
-  "rec_clave": "buy",
-  "market_cap": 1327866752,
-  "primera": 1797536629.3843868,
-  "ultima": 1797642947.0883222
  },
  "BBAI": {
   "score": 53,
@@ -1097,13 +1055,13 @@
   "sector": "Technology",
   "industria": "Communication Equipment",
   "precio": 5.15,
-  "cambio_pct": 10.042741,
+  "cambio_pct": 10.0427,
   "crec_ingresos": 15.586,
   "upside": 2.237864077669903,
   "rec_clave": "strong_buy",
   "market_cap": 3081045248,
   "primera": 1797536629.3843868,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "AGLT": {
   "score": 15,
@@ -1111,13 +1069,13 @@
   "sector": "Technology",
   "industria": "Computer Hardware",
   "precio": 16.17,
-  "cambio_pct": 19.866571,
+  "cambio_pct": 19.8666,
   "crec_ingresos": -0.833,
   "upside": -0.22696351267779846,
   "rec_clave": "strong_buy",
   "market_cap": 3914593536,
   "primera": 1797536629.3843868,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "YSS": {
   "score": 40,
@@ -1131,7 +1089,7 @@
   "rec_clave": "buy",
   "market_cap": 603283776,
   "primera": 1797550628.1076078,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CSCO": {
   "score": 61,
@@ -1215,35 +1173,7 @@
   "rec_clave": "hold",
   "market_cap": 169775184,
   "primera": 1797593506.4378538,
-  "ultima": 1797892700.9575498
- },
- "GOOGN": {
-  "score": 22,
-  "nombre": "Alphabet Inc. - Depositary Shar",
-  "sector": "Communication Services",
-  "industria": "Internet Content & Information",
-  "precio": 41.9,
-  "cambio_pct": 0.963859,
-  "crec_ingresos": 0.247,
-  "upside": null,
-  "rec_clave": "none",
-  "market_cap": null,
-  "primera": 1797615733.4780138,
-  "ultima": 1797642947.0883222
- },
- "GOOGM": {
-  "score": 22,
-  "nombre": "Alphabet Inc. - Depositary Shar",
-  "sector": "Communication Services",
-  "industria": "Internet Content & Information",
-  "precio": 42.42,
-  "cambio_pct": 0.807976,
-  "crec_ingresos": 0.247,
-  "upside": null,
-  "rec_clave": "none",
-  "market_cap": null,
-  "primera": 1797615733.4780138,
-  "ultima": 1797642947.0883222
+  "ultima": 1797911682.530141
  },
  "SPCE": {
   "score": 46,
@@ -1329,20 +1259,6 @@
   "primera": 1797615733.4780138,
   "ultima": 1797865831.2719631
  },
- "VIAV": {
-  "score": 75,
-  "nombre": "Viavi Solutions Inc.",
-  "sector": "Technology",
-  "industria": "Communication Equipment",
-  "precio": 36.18,
-  "cambio_pct": -2.05739,
-  "crec_ingresos": 0.569,
-  "upside": 0.5478164731896076,
-  "rec_clave": "strong_buy",
-  "market_cap": 8897462272,
-  "primera": 1797631010.895055,
-  "ultima": 1797642947.0883222
- },
  "LAES": {
   "score": 75,
   "nombre": "SEALSQ Corp",
@@ -1412,34 +1328,6 @@
   "market_cap": 936273088,
   "primera": 1797631010.895055,
   "ultima": 1797831258.2652903
- },
- "MEI": {
-  "score": 47,
-  "nombre": "Methode Electronics, Inc.",
-  "sector": "Technology",
-  "industria": "Electronic Components",
-  "precio": 8.21,
-  "cambio_pct": 5.12164,
-  "crec_ingresos": 0.081,
-  "upside": 0.5225334957369061,
-  "rec_clave": "buy",
-  "market_cap": 293042240,
-  "primera": 1797631010.895055,
-  "ultima": 1797642947.0883222
- },
- "NNBR": {
-  "score": 63,
-  "nombre": "NN, Inc.",
-  "sector": "Industrials",
-  "industria": "Conglomerates",
-  "precio": 3.95,
-  "cambio_pct": 5.89812,
-  "crec_ingresos": 0.262,
-  "upside": 0.7088607594936708,
-  "rec_clave": "strong_buy",
-  "market_cap": 370289760,
-  "primera": 1797631010.895055,
-  "ultima": 1797642947.0883222
  },
  "ROIV": {
   "score": 66,
@@ -1523,7 +1411,7 @@
   "rec_clave": "buy",
   "market_cap": 77125722112,
   "primera": 1797642947.0883222,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "VZ": {
   "score": 21,
@@ -1680,7 +1568,7 @@
   "ultima": 1797892700.9575498
  },
  "CWH": {
-  "score": 40,
+  "score": 25,
   "nombre": "Camping World Holdings, Inc.",
   "sector": "Consumer Cyclical",
   "industria": "Auto & Truck Dealerships",
@@ -1688,10 +1576,10 @@
   "cambio_pct": -1.08933,
   "crec_ingresos": -0.124,
   "upside": 0.5654493392070485,
-  "rec_clave": "buy",
+  "rec_clave": "none",
   "market_cap": 469236832,
   "primera": 1797662772.7372322,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "QDEL": {
   "score": 31,
@@ -1811,13 +1699,13 @@
   "sector": "Industrials",
   "industria": "Specialty Industrial Machinery",
   "precio": 10.39,
-  "cambio_pct": 9.253418,
+  "cambio_pct": 9.25342,
   "crec_ingresos": 0.953,
   "upside": 0.9682386910490854,
   "rec_clave": "buy",
   "market_cap": 4222144000,
   "primera": 1797662772.7372322,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "CORZ": {
   "score": 75,
@@ -1937,13 +1825,13 @@
   "sector": "Financial Services",
   "industria": "Credit Services",
   "precio": 6.45,
-  "cambio_pct": 18.131865,
+  "cambio_pct": 18.1319,
   "crec_ingresos": null,
   "upside": 0.30491007751937976,
   "rec_clave": "hold",
   "market_cap": 597748224,
   "primera": 1797865831.2719631,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "PONY": {
   "score": 75,
@@ -1951,13 +1839,13 @@
   "sector": "Technology",
   "industria": "Information Technology Services",
   "precio": 3.1,
-  "cambio_pct": 8.013938,
+  "cambio_pct": 8.01394,
   "crec_ingresos": 0.752,
   "upside": 3.478177419354839,
   "rec_clave": "strong_buy",
   "market_cap": 1349133056,
   "primera": 1797865831.2719631,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "SANA": {
   "score": 40,
@@ -1965,13 +1853,13 @@
   "sector": "Healthcare",
   "industria": "Biotechnology",
   "precio": 2.98,
-  "cambio_pct": 31.858408,
+  "cambio_pct": 31.8584,
   "crec_ingresos": null,
   "upside": 1.8763187919463085,
   "rec_clave": "strong_buy",
   "market_cap": 892912128,
   "primera": 1797865831.2719631,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "BKKT": {
   "score": 40,
@@ -2006,14 +1894,14 @@
   "nombre": "Chegg, Inc.",
   "sector": "Consumer Defensive",
   "industria": "Education & Training Services",
-  "precio": 0.5588,
-  "cambio_pct": 17.642103,
+  "precio": 0.585,
+  "cambio_pct": 23.1579,
   "crec_ingresos": -0.402,
-  "upside": 3.995830350751611,
+  "upside": 3.7720854700854702,
   "rec_clave": "none",
-  "market_cap": 62121548,
+  "market_cap": 65034192,
   "primera": 1797865831.2719631,
-  "ultima": 1797865831.2719631
+  "ultima": 1797911682.530141
  },
  "ANGX": {
   "score": 75,
@@ -2105,13 +1993,13 @@
   "sector": "Healthcare",
   "industria": "Biotechnology",
   "precio": 1.755,
-  "cambio_pct": 13.9610405,
+  "cambio_pct": 13.961,
   "crec_ingresos": null,
   "upside": 6.326005698005698,
   "rec_clave": "buy",
   "market_cap": 334790784,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "FLO": {
   "score": 17,
@@ -2125,7 +2013,7 @@
   "rec_clave": "none",
   "market_cap": 967091328,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "XTND": {
   "score": 75,
@@ -2139,7 +2027,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 765886848,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "XRX": {
   "score": 25,
@@ -2147,13 +2035,13 @@
   "sector": "Industrials",
   "industria": "Business Equipment & Supplies",
   "precio": 1.07,
-  "cambio_pct": 42.66667,
+  "cambio_pct": 42.6667,
   "crec_ingresos": -0.047,
   "upside": 0.6355140186915887,
   "rec_clave": "none",
   "market_cap": 150819584,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "TDOC": {
   "score": 6,
@@ -2167,7 +2055,7 @@
   "rec_clave": "hold",
   "market_cap": 1647934848,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "MBC": {
   "score": 60,
@@ -2189,13 +2077,13 @@
   "sector": "Technology",
   "industria": "Communication Equipment",
   "precio": 7.25,
-  "cambio_pct": 7.0901036,
+  "cambio_pct": 7.0901,
   "crec_ingresos": 0.006,
   "upside": 0.2857144827586206,
   "rec_clave": "buy",
   "market_cap": 590844736,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "EBS": {
   "score": 40,
@@ -2217,13 +2105,13 @@
   "sector": "Healthcare",
   "industria": "Biotechnology",
   "precio": 7.56,
-  "cambio_pct": 5.1460342,
+  "cambio_pct": 5.14603,
   "crec_ingresos": -0.03,
   "upside": 0.8665489417989419,
   "rec_clave": "buy",
   "market_cap": 1247468032,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "MLYS": {
   "score": 40,
@@ -2231,13 +2119,13 @@
   "sector": "Healthcare",
   "industria": "Biotechnology",
   "precio": 13.68,
-  "cambio_pct": 8.227847,
+  "cambio_pct": 8.22785,
   "crec_ingresos": null,
-  "upside": 2.135152777777778,
+  "upside": 2.1107865497076026,
   "rec_clave": "strong_buy",
   "market_cap": 1211461120,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "RIVN": {
   "score": 66,
@@ -2245,13 +2133,13 @@
   "sector": "Consumer Cyclical",
   "industria": "Auto Manufacturers",
   "precio": 13.86,
-  "cambio_pct": 10.262529,
+  "cambio_pct": 10.2625,
   "crec_ingresos": 0.383,
   "upside": 0.28343867243867255,
   "rec_clave": "buy",
   "market_cap": 20511299584,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
  },
  "GOOGL": {
   "score": 58,
@@ -2259,12 +2147,180 @@
   "sector": "Communication Services",
   "industria": "Internet Content & Information",
   "precio": 290.16,
-  "cambio_pct": 2.7151453,
+  "cambio_pct": 2.71515,
   "crec_ingresos": 0.247,
-  "upside": 0.3490249172870139,
+  "upside": 0.3501676661152467,
   "rec_clave": "strong_buy",
   "market_cap": 3567226978304,
   "primera": 1797892700.9575498,
-  "ultima": 1797892700.9575498
+  "ultima": 1797911682.530141
+ },
+ "TRLV": {
+  "score": 40,
+  "nombre": "Trulieve Cannabis Corp. Subordi",
+  "sector": "Healthcare",
+  "industria": "Drug Manufacturers - Specialty & Generic",
+  "precio": 8.5,
+  "cambio_pct": -3.95481,
+  "crec_ingresos": -0.201,
+  "upside": 1.1890752941176472,
+  "rec_clave": "strong_buy",
+  "market_cap": 1450368768,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "CARS": {
+  "score": 31,
+  "nombre": "Cars.com Inc.",
+  "sector": "Communication Services",
+  "industria": "Internet Content & Information",
+  "precio": 16.93,
+  "cambio_pct": 31.9564,
+  "crec_ingresos": 0.002,
+  "upside": -0.12665623154164204,
+  "rec_clave": "hold",
+  "market_cap": 881645824,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "CABO": {
+  "score": 23,
+  "nombre": "Cable One, Inc.",
+  "sector": "Communication Services",
+  "industria": "Telecom Services",
+  "precio": 3.15,
+  "cambio_pct": -16.6667,
+  "crec_ingresos": -0.117,
+  "upside": 0.2698412698412699,
+  "rec_clave": "hold",
+  "market_cap": 17893386,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "BMBL": {
+  "score": 0,
+  "nombre": "Bumble Inc.",
+  "sector": "Communication Services",
+  "industria": "Internet Content & Information",
+  "precio": 6.03,
+  "cambio_pct": 0.0,
+  "crec_ingresos": -0.159,
+  "upside": -0.25165837479270314,
+  "rec_clave": "none",
+  "market_cap": 933793792,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "KODK": {
+  "score": 26,
+  "nombre": "Eastman Kodak Company",
+  "sector": "Industrials",
+  "industria": "Specialty Business Services",
+  "precio": 10.2,
+  "cambio_pct": 0.0,
+  "crec_ingresos": 0.026,
+  "upside": 0.37254901960784326,
+  "rec_clave": "none",
+  "market_cap": 1000619968,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "BOLD": {
+  "score": 25,
+  "nombre": "Boundless Bio, Inc.",
+  "sector": "Healthcare",
+  "industria": "Biotechnology",
+  "precio": 0.4311,
+  "cambio_pct": 5.14635,
+  "crec_ingresos": null,
+  "upside": 8.278589654372537,
+  "rec_clave": "none",
+  "market_cap": 341655,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "PGEN": {
+  "score": 60,
+  "nombre": "Precigen, Inc.",
+  "sector": "Healthcare",
+  "industria": "Biotechnology",
+  "precio": 4.43,
+  "cambio_pct": 5.72792,
+  "crec_ingresos": 24.376,
+  "upside": 2.0850270880361177,
+  "rec_clave": "none",
+  "market_cap": 1588376320,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "PETS": {
+  "score": 0,
+  "nombre": "PetMed Express, Inc.",
+  "sector": "Healthcare",
+  "industria": "Pharmaceutical Retailers",
+  "precio": 1.03,
+  "cambio_pct": 15.445,
+  "crec_ingresos": -0.194,
+  "upside": null,
+  "rec_clave": "none",
+  "market_cap": 22898218,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "NTNX": {
+  "score": 78,
+  "nombre": "Nutanix, Inc.",
+  "sector": "Technology",
+  "industria": "Software - Infrastructure",
+  "precio": 50.61,
+  "cambio_pct": 1.58571,
+  "crec_ingresos": 0.152,
+  "upside": 0.38843449911084765,
+  "rec_clave": "buy",
+  "market_cap": 13795813376,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "COF": {
+  "score": 56,
+  "nombre": "Capital One Financial Corporati",
+  "sector": "Financial Services",
+  "industria": "Credit Services",
+  "precio": 170.37,
+  "cambio_pct": -0.339282,
+  "crec_ingresos": 0.062,
+  "upside": 0.45174942771614723,
+  "rec_clave": "strong_buy",
+  "market_cap": 102483206144,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "ONON": {
+  "score": 55,
+  "nombre": "On Holding AG",
+  "sector": "Consumer Cyclical",
+  "industria": "Footwear & Accessories",
+  "precio": 28.5,
+  "cambio_pct": 0.0,
+  "crec_ingresos": 0.172,
+  "upside": 0.4957242105263159,
+  "rec_clave": "buy",
+  "market_cap": 9533953024,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
+ },
+ "LYNX": {
+  "score": 43,
+  "nombre": "Lyntris Inc.",
+  "sector": "Industrials",
+  "industria": "Aerospace & Defense",
+  "precio": 17.49,
+  "cambio_pct": 15.6746,
+  "crec_ingresos": 0.904,
+  "upside": 0.1339811320754718,
+  "rec_clave": "none",
+  "market_cap": 2027954688,
+  "primera": 1797911682.530141,
+  "ultima": 1797911682.530141
  }
 }
