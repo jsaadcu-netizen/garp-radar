@@ -3,9 +3,9 @@
   "nombre": "Advanced Micro Devices, Inc.",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 475.64,
-  "market_cap": 787215417344,
-  "score": 97,
+  "precio": 479.34,
+  "market_cap": 793339166720,
+  "score": 96,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 44.7%",
    "\u2705 Ingresos proyectados +1y > 15.0% (durabilidad) \u2014 83.7%",
@@ -14,19 +14,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 17.8%, fiscal 8.1% \u2192 10.7%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $6.74B",
    "\u2705 PEG < 1.5 \u2014 0.23",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 35.3% (49 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 34.2% (49 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $787.22B"
+   "\u2705 Market cap > $2.00B \u2014 $793.34B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "SKHY": {
   "nombre": "SK hynix Inc.",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 125.34,
-  "market_cap": 883864174592,
+  "precio": 126.49,
+  "market_cap": 891973664768,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 327.9%",
@@ -36,19 +36,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 74.5%, fiscal 35.5% \u2192 48.6%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $24.79T",
    "\u2705 PEG < 1.5 \u2014 0.07",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 90.0% (14 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 88.3% (14 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $883.86B"
+   "\u2705 Market cap > $2.00B \u2014 $891.97B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "LRCX": {
   "nombre": "Lam Research Corporation",
   "sector": "Technology",
   "industria": "Semiconductor Equipment & Materials",
-  "precio": 180.08,
-  "market_cap": 224950697984,
+  "precio": 179.05,
+  "market_cap": 223664062464,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 54.4%",
@@ -57,20 +57,20 @@
    "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 51.1%",
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 37.0%, fiscal 32.0% \u2192 35.3%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $4.89B",
-   "\u2705 PEG < 1.5 \u2014 0.58",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 81.7% (30 analistas)",
+   "\u2705 PEG < 1.5 \u2014 0.57",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 82.8% (30 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $224.95B"
+   "\u2705 Market cap > $2.00B \u2014 $223.66B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "TSM": {
   "nombre": "Taiwan Semiconductor Manufactur",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 347.09,
-  "market_cap": 1800172863488,
+  "precio": 347.3758,
+  "market_cap": 1801655156736,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 50.9%",
@@ -80,19 +80,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 58.0%, fiscal 45.7% \u2192 50.8%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $992.38B",
    "\u2705 PEG < 1.5 \u2014 0.44",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 70.6% (20 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 70.4% (20 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
    "\u2705 Market cap > $2.00B \u2014 $1.80T"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "KLAC": {
   "nombre": "KLA Corporation",
   "sector": "Technology",
   "industria": "Semiconductor Equipment & Materials",
-  "precio": 138.395,
-  "market_cap": 180323483648,
+  "precio": 139.155,
+  "market_cap": 181313732608,
   "score": 90,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 28.9%",
@@ -102,19 +102,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 42.6%, fiscal 41.2% \u2192 41.7%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $3.77B",
    "\u2705 PEG < 1.5 \u2014 0.88",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 49.4% (26 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 48.6% (26 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 buy",
-   "\u2705 Market cap > $2.00B \u2014 $180.32B"
+   "\u2705 Market cap > $2.00B \u2014 $181.31B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "CRDO": {
   "nombre": "Credo Technology Group Holding ",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 93.31,
-  "market_cap": 17644171264,
+  "precio": 95.21,
+  "market_cap": 18000136192,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 101.5%",
@@ -124,19 +124,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 30.6%, fiscal 8.5% \u2192 33.3%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $407.0M",
    "\u2705 PEG < 1.5 \u2014 0.17",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 111.1% (21 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 106.9% (21 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $17.64B"
+   "\u2705 Market cap > $2.00B \u2014 $18.00B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "WDC": {
   "nombre": "Western Digital Corporation",
   "sector": "Technology",
   "industria": "Computer Hardware",
-  "precio": 351.5,
-  "market_cap": 131574628352,
+  "precio": 360.17,
+  "market_cap": 134820012032,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 55.5%",
@@ -146,19 +146,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 40.9%, fiscal 22.4% \u2192 35.6%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $3.51B",
    "\u2705 PEG < 1.5 \u2014 0.15",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 62.0% (24 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 58.1% (24 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 buy",
-   "\u2705 Market cap > $2.00B \u2014 $131.57B"
+   "\u2705 Market cap > $2.00B \u2014 $134.82B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "SNDK": {
   "nombre": "Sandisk Corporation",
   "sector": "Technology",
   "industria": "Computer Hardware",
-  "precio": 86.34,
-  "market_cap": 98282102784,
+  "precio": 86.445,
+  "market_cap": 98401632256,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 377.9%",
@@ -168,19 +168,19 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 72.7%, fiscal 6.9% \u2192 61.6%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $11.49B",
    "\u2705 PEG < 1.5 \u2014 0.10",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 155.3% (24 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 155.0% (24 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $98.28B"
+   "\u2705 Market cap > $2.00B \u2014 $98.40B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "ALAB": {
   "nombre": "Astera Labs, Inc.",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 208.36,
-  "market_cap": 36417593344,
+  "precio": 208.13,
+  "market_cap": 36377395200,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 153.7%",
@@ -190,12 +190,12 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 25.5%, fiscal -29.3% \u2192 20.3%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $281.8M",
    "\u2705 PEG < 1.5 \u2014 0.44",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 56.6% (24 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 56.8% (24 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 buy",
-   "\u2705 Market cap > $2.00B \u2014 $36.42B"
+   "\u2705 Market cap > $2.00B \u2014 $36.38B"
   ],
   "primera": 1797983729.7293909,
-  "ultima_confirmacion": 1798033446.9453497
+  "ultima_confirmacion": 1798055840.897166
  },
  "TER": {
   "nombre": "Teradyne, Inc.",
