@@ -19,7 +19,7 @@
    "\u2705 Market cap > $2.00B \u2014 $801.27B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "SKHY": {
   "nombre": "SK hynix Inc.",
@@ -63,7 +63,7 @@
    "\u2705 Market cap > $2.00B \u2014 $232.26B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "TSM": {
   "nombre": "Taiwan Semiconductor Manufactur",
@@ -85,7 +85,7 @@
    "\u2705 Market cap > $2.00B \u2014 $1.81T"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "KLAC": {
   "nombre": "KLA Corporation",
@@ -107,7 +107,7 @@
    "\u2705 Market cap > $2.00B \u2014 $184.71B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "CRDO": {
   "nombre": "Credo Technology Group Holding ",
@@ -129,7 +129,7 @@
    "\u2705 Market cap > $2.00B \u2014 $17.65B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "WDC": {
   "nombre": "Western Digital Corporation",
@@ -151,7 +151,7 @@
    "\u2705 Market cap > $2.00B \u2014 $134.18B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "SNDK": {
   "nombre": "Sandisk Corporation",
@@ -173,7 +173,7 @@
    "\u2705 Market cap > $2.00B \u2014 $99.83B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798515686.928409
+  "ultima_confirmacion": 1798547305.360173
  },
  "ALAB": {
   "nombre": "Astera Labs, Inc.",
@@ -196,5 +196,27 @@
   ],
   "primera": 1797983729.7293909,
   "ultima_confirmacion": 1798451162.5943239
+ },
+ "ASML": {
+  "nombre": "ASML Holding N.V. - New York Re",
+  "sector": "Technology",
+  "industria": "Semiconductor Equipment & Materials",
+  "precio": 1402.11,
+  "market_cap": 540398059520,
+  "score": 100,
+  "criterios": [
+   "\u2705 Ingresos YoY > 25.0% \u2014 55.2%",
+   "\u2705 Ingresos proyectados +1y > 15.0% (durabilidad) \u2014 29.6%",
+   "\u2705 Crecimiento EPS/utilidades > 20.0% \u2014 135.9%",
+   "\u2705 Margen bruto > 40.0% (escalabilidad) \u2014 54.3%",
+   "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 38.6%, fiscal 31.9% \u2192 34.6%",
+   "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $11.03B",
+   "\u2705 PEG < 1.5 \u2014 0.58",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 40.0% (17 analistas)",
+   "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
+   "\u2705 Market cap > $2.00B \u2014 $540.40B"
+  ],
+  "primera": 1798547305.360173,
+  "ultima_confirmacion": 1798547305.360173
  }
 }

@@ -11,7 +11,7 @@
   "rec_clave": "buy",
   "market_cap": 3404400164864,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "MU": {
   "score": 100,
@@ -25,7 +25,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 843762696192,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "AVGO": {
   "score": 90,
@@ -39,7 +39,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 1933300596736,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "AMD": {
   "score": 96,
@@ -53,7 +53,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 801266925568,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "PLTR": {
   "score": 80,
@@ -67,7 +67,7 @@
   "rec_clave": "buy",
   "market_cap": 498332303360,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CRDO": {
   "score": 100,
@@ -81,7 +81,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 17649844224,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "TSM": {
   "score": 100,
@@ -95,7 +95,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 1805048217600,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "APH": {
   "score": 99,
@@ -109,7 +109,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 195071639552,
   "primera": 1781279440.6840675,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "BMY": {
   "score": 29,
@@ -123,7 +123,7 @@
   "rec_clave": "buy",
   "market_cap": 116369809408,
   "primera": 1781296696.095258,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "INTC": {
   "score": 58,
@@ -137,7 +137,7 @@
   "rec_clave": "buy",
   "market_cap": 310608592896,
   "primera": 1781308107.9330657,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "SPCX": {
   "score": 75,
@@ -151,10 +151,10 @@
   "rec_clave": "buy",
   "market_cap": 2097866997760,
   "primera": 1781660466.0210392,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "SKHY": {
-  "score": 100,
+  "score": 85,
   "nombre": "SK hynix Inc.",
   "sector": "Technology",
   "industria": "Semiconductors",
@@ -162,10 +162,10 @@
   "cambio_pct": -2.37081,
   "crec_ingresos": 3.279,
   "upside": 0.960346147513994,
-  "rec_clave": "strong_buy",
+  "rec_clave": "none",
   "market_cap": 856644517888,
   "primera": 1783968938.5002291,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "COUR": {
   "score": 73,
@@ -179,7 +179,7 @@
   "rec_clave": "buy",
   "market_cap": 990403008,
   "primera": 1785174878.66723,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ASX": {
   "score": 85,
@@ -193,7 +193,7 @@
   "rec_clave": "none",
   "market_cap": 68633468928,
   "primera": 1785556077.1087623,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "LRCX": {
   "score": 100,
@@ -207,7 +207,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 232258338816,
   "primera": 1785556077.1087623,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "SMCI": {
   "score": 91,
@@ -221,7 +221,7 @@
   "rec_clave": "hold",
   "market_cap": 17621147648,
   "primera": 1786374936.6961355,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "IREN": {
   "score": 40,
@@ -235,7 +235,7 @@
   "rec_clave": "buy",
   "market_cap": 5928272896,
   "primera": 1786461317.480942,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ASTS": {
   "score": 75,
@@ -249,7 +249,7 @@
   "rec_clave": "buy",
   "market_cap": 10619291648,
   "primera": 1786502564.1333537,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "GPRO": {
   "score": 0,
@@ -263,7 +263,7 @@
   "rec_clave": "none",
   "market_cap": 197958896,
   "primera": 1786510837.4189425,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "GENI": {
   "score": 75,
@@ -277,7 +277,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 1792366592,
   "primera": 1788877884.5849261,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "GRAB": {
   "score": 64,
@@ -291,7 +291,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 10940269568,
   "primera": 1788892732.2628791,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "VNET": {
   "score": 53,
@@ -319,7 +319,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 3601430784,
   "primera": 1791473681.233478,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CIFR": {
   "score": 40,
@@ -333,7 +333,7 @@
   "rec_clave": "buy",
   "market_cap": 3322338048,
   "primera": 1791906984.4934,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "WULF": {
   "score": 75,
@@ -347,7 +347,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 5426463744,
   "primera": 1791926005.2266738,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CRWV": {
   "score": 75,
@@ -361,10 +361,10 @@
   "rec_clave": "buy",
   "market_cap": 32543035392,
   "primera": 1791955027.049747,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "UMC": {
-  "score": 55,
+  "score": 49,
   "nombre": "United Microelectronics Corpora",
   "sector": "Technology",
   "industria": "Semiconductors",
@@ -372,10 +372,10 @@
   "cambio_pct": 0.878591,
   "crec_ingresos": 0.256,
   "upside": 0.33546951702296124,
-  "rec_clave": "hold",
+  "rec_clave": "none",
   "market_cap": 31741872128,
   "primera": 1792557773.4950032,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CAPR": {
   "score": 7,
@@ -389,7 +389,7 @@
   "rec_clave": "hold",
   "market_cap": 85468904,
   "primera": 1793170227.1142037,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NCLH": {
   "score": 37,
@@ -403,7 +403,7 @@
   "rec_clave": "buy",
   "market_cap": 8221030400,
   "primera": 1793315778.151419,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "KLAC": {
   "score": 90,
@@ -417,7 +417,7 @@
   "rec_clave": "buy",
   "market_cap": 184707940352,
   "primera": 1793408345.3101916,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "FLNC": {
   "score": 7,
@@ -431,7 +431,7 @@
   "rec_clave": "hold",
   "market_cap": 1233051648,
   "primera": 1793519645.5538816,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "DELL": {
   "score": 95,
@@ -445,7 +445,7 @@
   "rec_clave": "buy",
   "market_cap": 222993809408,
   "primera": 1793678380.9445543,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CVS": {
   "score": 43,
@@ -459,7 +459,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 102345138176,
   "primera": 1793947167.0598164,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "COHR": {
   "score": 85,
@@ -473,7 +473,7 @@
   "rec_clave": "none",
   "market_cap": 49633587200,
   "primera": 1794012900.701958,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NIO": {
   "score": 75,
@@ -483,11 +483,11 @@
   "precio": 2.54,
   "cambio_pct": -4.51128,
   "crec_ingresos": 0.558,
-  "upside": 0.8289763779527559,
+  "upside": 0.8324360236220474,
   "rec_clave": "buy",
   "market_cap": 6364394496,
   "primera": 1794521635.5001986,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "AMAT": {
   "score": 100,
@@ -501,7 +501,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 239278899200,
   "primera": 1794637073.4207933,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "F": {
   "score": 27,
@@ -515,7 +515,7 @@
   "rec_clave": "buy",
   "market_cap": 50114879488,
   "primera": 1794887436.4895346,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "TXN": {
   "score": 74,
@@ -543,7 +543,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 2060601655296,
   "primera": 1795141053.1276643,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "OI": {
   "score": 40,
@@ -557,7 +557,7 @@
   "rec_clave": "buy",
   "market_cap": 666572480,
   "primera": 1795169920.46079,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "MS": {
   "score": 44,
@@ -585,7 +585,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 99830210560,
   "primera": 1795222025.7795334,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "STLA": {
   "score": 32,
@@ -599,7 +599,7 @@
   "rec_clave": "hold",
   "market_cap": 9004249088,
   "primera": 1795600224.675579,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "FIS": {
   "score": 75,
@@ -613,7 +613,7 @@
   "rec_clave": "hold",
   "market_cap": 12969231360,
   "primera": 1796090221.6313787,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "M": {
   "score": 50,
@@ -627,7 +627,7 @@
   "rec_clave": "hold",
   "market_cap": 4630898176,
   "primera": 1796377180.875544,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "SOFI": {
   "score": 100,
@@ -641,7 +641,7 @@
   "rec_clave": "buy",
   "market_cap": 17066600448,
   "primera": 1796435201.3758636,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "UAA": {
   "score": 31,
@@ -655,7 +655,7 @@
   "rec_clave": "hold",
   "market_cap": 1821272960,
   "primera": 1796761351.2814913,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NFLX": {
   "score": 68,
@@ -669,7 +669,7 @@
   "rec_clave": "buy",
   "market_cap": 265268658176,
   "primera": 1797125320.0611982,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "WDC": {
   "score": 100,
@@ -683,7 +683,7 @@
   "rec_clave": "buy",
   "market_cap": 134183657472,
   "primera": 1797370656.9497967,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "PLAY": {
   "score": 16,
@@ -697,7 +697,7 @@
   "rec_clave": "buy",
   "market_cap": 349857376,
   "primera": 1797370656.9497967,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "UPST": {
   "score": 80,
@@ -711,7 +711,7 @@
   "rec_clave": "none",
   "market_cap": 1765519488,
   "primera": 1797470668.2637608,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ANET": {
   "score": 79,
@@ -725,7 +725,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 296507899904,
   "primera": 1797493059.4904902,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "SKIL": {
   "score": 0,
@@ -767,7 +767,7 @@
   "rec_clave": "buy",
   "market_cap": 1772791936,
   "primera": 1797493059.4904902,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "BLND": {
   "score": 41,
@@ -781,7 +781,7 @@
   "rec_clave": "buy",
   "market_cap": 130381616,
   "primera": 1797493059.4904902,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NMRA": {
   "score": 25,
@@ -809,7 +809,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 2955410176,
   "primera": 1797536629.3843868,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "AGLT": {
   "score": 15,
@@ -837,7 +837,7 @@
   "rec_clave": "hold",
   "market_cap": 146507856,
   "primera": 1797593506.4378538,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ADI": {
   "score": 89,
@@ -907,7 +907,7 @@
   "rec_clave": "none",
   "market_cap": 249486592,
   "primera": 1797892700.9575498,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "RIVN": {
   "score": 58,
@@ -921,7 +921,7 @@
   "rec_clave": "none",
   "market_cap": 18809425920,
   "primera": 1797892700.9575498,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "KODK": {
   "score": 20,
@@ -945,11 +945,11 @@
   "precio": 28.68,
   "cambio_pct": 0.104714,
   "crec_ingresos": 0.172,
-  "upside": 0.4870831241283124,
+  "upside": 0.4873579149232916,
   "rec_clave": "buy",
   "market_cap": 9594167296,
   "primera": 1797911682.530141,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "HSAI": {
   "score": 59,
@@ -1019,7 +1019,7 @@
   "rec_clave": "none",
   "market_cap": 8325533696,
   "primera": 1797967025.6733131,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "VSNT": {
   "score": 2,
@@ -1073,9 +1073,9 @@
   "crec_ingresos": -0.025,
   "upside": 2.2180294025157234,
   "rec_clave": "strong_buy",
-  "market_cap": 27706241024,
+  "market_cap": 28016021504,
   "primera": 1797983729.7293909,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "WIX": {
   "score": 46,
@@ -1131,7 +1131,7 @@
   "rec_clave": "buy",
   "market_cap": 6687674880,
   "primera": 1798094024.877172,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CRBG": {
   "score": 71,
@@ -1215,7 +1215,7 @@
   "rec_clave": "none",
   "market_cap": 17982928,
   "primera": 1798123764.4530811,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "EVEX": {
   "score": 40,
@@ -1313,7 +1313,7 @@
   "rec_clave": "buy",
   "market_cap": 152788960,
   "primera": 1798144688.8094614,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "FUN": {
   "score": 25,
@@ -1551,7 +1551,7 @@
   "rec_clave": "none",
   "market_cap": 150232864,
   "primera": 1798185368.722549,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "GMRS": {
   "score": 70,
@@ -1621,7 +1621,7 @@
   "rec_clave": "none",
   "market_cap": 4096925184,
   "primera": 1798233484.145586,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "TE": {
   "score": 40,
@@ -1649,7 +1649,7 @@
   "rec_clave": "hold",
   "market_cap": 1486307072,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "DDD": {
   "score": 33,
@@ -1663,7 +1663,7 @@
   "rec_clave": "none",
   "market_cap": 264678832,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "IHRT": {
   "score": 28,
@@ -1691,7 +1691,7 @@
   "rec_clave": "none",
   "market_cap": 192116240,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "DBI": {
   "score": 18,
@@ -1705,10 +1705,10 @@
   "rec_clave": "none",
   "market_cap": 229356080,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ANGX": {
-  "score": 75,
+  "score": 60,
   "nombre": "Angel Studios, Inc.",
   "sector": "Communication Services",
   "industria": "Entertainment",
@@ -1716,10 +1716,10 @@
   "cambio_pct": 5.84795,
   "crec_ingresos": 1.077,
   "upside": 0.5101289134438305,
-  "rec_clave": "strong_buy",
+  "rec_clave": "none",
   "market_cap": 1067029696,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NXH": {
   "score": 60,
@@ -1733,7 +1733,7 @@
   "rec_clave": "none",
   "market_cap": 130920480,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "AUTL": {
   "score": 75,
@@ -1747,7 +1747,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 292974368,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "FIP": {
   "score": 60,
@@ -1761,7 +1761,7 @@
   "rec_clave": "none",
   "market_cap": 375817920,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "TSHA": {
   "score": 40,
@@ -1775,10 +1775,10 @@
   "rec_clave": "strong_buy",
   "market_cap": 1366130816,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "CDXS": {
-  "score": 75,
+  "score": 60,
   "nombre": "Codexis, Inc.",
   "sector": "Healthcare",
   "industria": "Biotechnology",
@@ -1786,10 +1786,10 @@
   "cambio_pct": 6.25,
   "crec_ingresos": 1.24,
   "upside": 4.162067226890756,
-  "rec_clave": "buy",
+  "rec_clave": "none",
   "market_cap": 130421064,
   "primera": 1798490889.9795911,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "LSCC": {
   "score": 75,
@@ -1803,7 +1803,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 25616269312,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "VISN": {
   "score": 39,
@@ -1817,7 +1817,7 @@
   "rec_clave": "none",
   "market_cap": 936488896,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "IQ": {
   "score": 40,
@@ -1827,11 +1827,11 @@
   "precio": 0.4377,
   "cambio_pct": -5.62743,
   "crec_ingresos": -0.101,
-  "upside": 1.4427221841443911,
+  "upside": 1.4471884852638797,
   "rec_clave": "buy",
   "market_cap": 422391328,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "IRWD": {
   "score": 56,
@@ -1845,7 +1845,7 @@
   "rec_clave": "buy",
   "market_cap": 1047936256,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "MLYS": {
   "score": 40,
@@ -1859,7 +1859,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 1176923776,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "HTZ": {
   "score": 30,
@@ -1873,7 +1873,7 @@
   "rec_clave": "none",
   "market_cap": 346741824,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "PACB": {
   "score": 45,
@@ -1887,7 +1887,7 @@
   "rec_clave": "buy",
   "market_cap": 557009536,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "ANVS": {
   "score": 25,
@@ -1901,7 +1901,7 @@
   "rec_clave": "none",
   "market_cap": 117801440,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "PYXS": {
   "score": 40,
@@ -1915,7 +1915,7 @@
   "rec_clave": "strong_buy",
   "market_cap": 270313760,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "TDUP": {
   "score": 46,
@@ -1929,7 +1929,7 @@
   "rec_clave": "buy",
   "market_cap": 198329760,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "KSS": {
   "score": 36,
@@ -1943,7 +1943,7 @@
   "rec_clave": "hold",
   "market_cap": 2510029568,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
  },
  "NVG": {
   "score": 0,
@@ -1957,6 +1957,174 @@
   "rec_clave": "none",
   "market_cap": 2173321728,
   "primera": 1798515686.928409,
-  "ultima": 1798515686.928409
+  "ultima": 1798547305.360173
+ },
+ "NOK": {
+  "score": 58,
+  "nombre": "Nokia Corporation Sponsored",
+  "sector": "Technology",
+  "industria": "Communication Equipment",
+  "precio": 8.23,
+  "cambio_pct": -0.603867,
+  "crec_ingresos": 0.097,
+  "upside": 0.6899550425273389,
+  "rec_clave": "none",
+  "market_cap": 46573039616,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "SNAP": {
+  "score": 32,
+  "nombre": "Snap Inc.",
+  "sector": "Communication Services",
+  "industria": "Internet Content & Information",
+  "precio": 5.66,
+  "cambio_pct": -3.24786,
+  "crec_ingresos": 0.143,
+  "upside": 0.2150070671378092,
+  "rec_clave": "hold",
+  "market_cap": 9772424192,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "NLST": {
+  "score": 60,
+  "nombre": "Netlist, Inc.",
+  "sector": "Technology",
+  "industria": "Electronics & Computer Distribution",
+  "precio": 6.25,
+  "cambio_pct": 17.0412,
+  "crec_ingresos": 1.489,
+  "upside": 1.4,
+  "rec_clave": "none",
+  "market_cap": 2425260032,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "PLBL": {
+  "score": 0,
+  "nombre": "Polibeli Group Ltd",
+  "sector": "Consumer Cyclical",
+  "industria": "Department Stores",
+  "precio": 7.86,
+  "cambio_pct": 8.26446,
+  "crec_ingresos": -0.346,
+  "upside": null,
+  "rec_clave": "none",
+  "market_cap": 2879805440,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "YOU": {
+  "score": 62,
+  "nombre": "Clear Secure, Inc.",
+  "sector": "Technology",
+  "industria": "Software - Application",
+  "precio": 58.12,
+  "cambio_pct": 6.54445,
+  "crec_ingresos": 0.278,
+  "upside": 0.19866947694425327,
+  "rec_clave": "none",
+  "market_cap": 8768877568,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "BOOT": {
+  "score": 52,
+  "nombre": "Boot Barn Holdings, Inc.",
+  "sector": "Consumer Cyclical",
+  "industria": "Apparel Retail",
+  "precio": 133.79,
+  "cambio_pct": 5.6209,
+  "crec_ingresos": 0.151,
+  "upside": 0.35037499065699995,
+  "rec_clave": "none",
+  "market_cap": 4000920320,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "ASML": {
+  "score": 100,
+  "nombre": "ASML Holding N.V. - New York Re",
+  "sector": "Technology",
+  "industria": "Semiconductor Equipment & Materials",
+  "precio": 1402.11,
+  "cambio_pct": 4.28176,
+  "crec_ingresos": 0.552,
+  "upside": 0.3995461126445145,
+  "rec_clave": "strong_buy",
+  "market_cap": 540398059520,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "DLTR": {
+  "score": 14,
+  "nombre": "Dollar Tree, Inc.",
+  "sector": "Consumer Defensive",
+  "industria": "Discount Stores",
+  "precio": 153.58,
+  "cambio_pct": 4.25633,
+  "crec_ingresos": 0.069,
+  "upside": -0.0010217476233885512,
+  "rec_clave": "hold",
+  "market_cap": 28553521152,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "AB": {
+  "score": 11,
+  "nombre": "AllianceBernstein Holding L.P.",
+  "sector": "Financial Services",
+  "industria": "Asset Management",
+  "precio": 32.61,
+  "cambio_pct": 4.2186,
+  "crec_ingresos": null,
+  "upside": 0.07329040171726466,
+  "rec_clave": "hold",
+  "market_cap": 2994623232,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "BSP": {
+  "score": 47,
+  "nombre": "Bending Spoons S.p.A.",
+  "sector": "Technology",
+  "industria": "Software - Application",
+  "precio": 43.015,
+  "cambio_pct": 4.15254,
+  "crec_ingresos": 1.251,
+  "upside": 0.18757014994769258,
+  "rec_clave": "none",
+  "market_cap": 28249632768,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "CDLR": {
+  "score": 60,
+  "nombre": "Cadeler plc",
+  "sector": "Industrials",
+  "industria": "Engineering & Construction",
+  "precio": 5.65,
+  "cambio_pct": 4.05157,
+  "crec_ingresos": 0.654,
+  "upside": 0.5044247787610618,
+  "rec_clave": "none",
+  "market_cap": 2008037376,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
+ },
+ "NWL": {
+  "score": 21,
+  "nombre": "Newell Brands Inc.",
+  "sector": "Consumer Defensive",
+  "industria": "Household & Personal Products",
+  "precio": 5.65,
+  "cambio_pct": 3.86029,
+  "crec_ingresos": 0.037,
+  "upside": 0.28871681415929196,
+  "rec_clave": "none",
+  "market_cap": 2406899968,
+  "primera": 1798547305.360173,
+  "ultima": 1798547305.360173
  }
 }
