@@ -19,7 +19,7 @@
    "\u2705 Market cap > $2.00B \u2014 $771.87B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "SKHY": {
   "nombre": "SK hynix Inc.",
@@ -41,7 +41,7 @@
    "\u2705 Market cap > $2.00B \u2014 $812.64B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "LRCX": {
   "nombre": "Lam Research Corporation",
@@ -63,14 +63,14 @@
    "\u2705 Market cap > $2.00B \u2014 $215.22B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "TSM": {
   "nombre": "Taiwan Semiconductor Manufactur",
   "sector": "Technology",
   "industria": "Semiconductors",
-  "precio": 342.59,
-  "market_cap": 1776833789952,
+  "precio": 339.09,
+  "market_cap": 1758681104384,
   "score": 100,
   "criterios": [
    "\u2705 Ingresos YoY > 25.0% \u2014 50.9%",
@@ -80,12 +80,12 @@
    "\u2705 Margen op. > 10.0% y en expansi\u00f3n \u2014 TTM 58.0%, fiscal 45.7% \u2192 50.8%",
    "\u2705 Free Cash Flow positivo (autofinanciado) \u2014 $992.38B",
    "\u2705 PEG < 1.5 \u2014 0.43",
-   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 72.8% (20 analistas)",
+   "\u2705 Upside 12m > 20.0% con \u22655 analistas \u2014 76.0% (19 analistas)",
    "\u2705 Consenso Buy/Strong Buy \u2014 strong_buy",
-   "\u2705 Market cap > $2.00B \u2014 $1.78T"
+   "\u2705 Market cap > $2.00B \u2014 $1.76T"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798619238.7651486
+  "ultima_confirmacion": 1798822328.9713047
  },
  "KLAC": {
   "nombre": "KLA Corporation",
@@ -107,7 +107,7 @@
    "\u2705 Market cap > $2.00B \u2014 $174.91B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "CRDO": {
   "nombre": "Credo Technology Group Holding ",
@@ -129,7 +129,7 @@
    "\u2705 Market cap > $2.00B \u2014 $16.58B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "WDC": {
   "nombre": "Western Digital Corporation",
@@ -151,7 +151,7 @@
    "\u2705 Market cap > $2.00B \u2014 $129.53B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "SNDK": {
   "nombre": "Sandisk Corporation",
@@ -173,7 +173,7 @@
    "\u2705 Market cap > $2.00B \u2014 $95.36B"
   ],
   "primera": 1797550628.1076078,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  },
  "TXN": {
   "nombre": "Texas Instruments Incorporated",
@@ -195,6 +195,6 @@
    "\u2705 Market cap > $2.00B \u2014 $259.16B"
   ],
   "primera": 1798742544.0084565,
-  "ultima_confirmacion": 1798791235.7214754
+  "ultima_confirmacion": 1798822328.9713047
  }
 }
